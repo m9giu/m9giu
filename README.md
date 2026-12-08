@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner-m9.png" alt="M9" width="100%">
+  <img src="./assets/banner-m9-profile.jpg" alt="M9GIU" width="100%">
 </p>
 
 ---
