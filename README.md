@@ -2,7 +2,7 @@
   <img src="./assets/m9giu-banner.png" alt="M9GIU — conception, engineering, materialization · Insert coin" width="100%">
 </p>
 
-<h3 align="center">Software · Intelligent Systems · Digital Products</h3>
+<h2 align="center">Software · Intelligent Systems · Digital Products</h2>
 
 <p align="center">
   <picture>
