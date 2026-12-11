@@ -1,15 +1,16 @@
-<p align="center">
+<p align="left">
   <img src="./assets/m9giu-banner.png" alt="M9GIU — conception, engineering, materialization" width="100%">
 </p>
 
-<p align="center">
-  Software, intelligent systems &amp; digital products.
-</p>
+Software, intelligent systems &amp; digital products.
 
-<p align="center">
-  <code>from principles import decisions</code>
-</p>
+<details>
+<summary><kbd>Insert coin.</kbd></summary>
 
-<p align="center">
-  <em>Insert coin.</em>
-</p>
+```python
+from principles import decisions
+```
+
+<sub>Among other things...</sub>
+
+</details>
