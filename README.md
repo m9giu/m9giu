@@ -2,10 +2,11 @@
   <img src="./assets/m9giu-banner.png" alt="M9GIU — conception, engineering, materialization · Insert coin" width="100%">
 </p>
 
-<p align="center">
-  Software, intelligent systems &amp; digital products.
-</p>
+<h3 align="center">Software · Intelligent Systems · Digital Products</h3>
 
-```python
-from principles import decisions
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/signature-dark.svg">
+    <img src="./assets/signature-light.svg" alt="from principles import decisions" width="372">
+  </picture>
+</p>
