@@ -1,0 +1,37 @@
+name: Day counter
+
+# 23:17 UTC = 00:17 Europe/Madrid (CET). Under CEST it lands at 01:17 local.
+on:
+  schedule:
+    - cron: '17 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: day-counter
+  cancel-in-progress: false
+
+jobs:
+  update:
+    # Set the repository variable M9_ALERT_ENABLED=false to disable, or delete this file.
+    if: vars.M9_ALERT_ENABLED != 'false'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update the managed block
+        run: python3 scripts/day_counter.py
+
+      - name: Commit only when something changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "no effective change"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: day counter $(date -u +%Y-%m-%d)"
+          git push
