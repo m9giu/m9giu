@@ -1,5 +1,5 @@
 <!-- m9:alert:start -->
-> ☾⋆ **Day 017.** My agents are orchestrating a Gypsy curse until GitHub gives me my contributions back.<br>`2026.11.26 — 2026.12.12 · 3,000+ missing since 2025`
+> ☾⋆ **Day 017.** My agents are orchestrating a gypsy curse until GitHub gives me my contributions back.<br>`2026.11.26 — 2026.12.12 · 3,000+ missing since 2025`
 <!-- m9:alert:end -->
 
 <p align="center">
