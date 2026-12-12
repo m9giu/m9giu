@@ -1,7 +1,7 @@
 <!-- m9:alert:start -->
-> **Day 017.** My agents won't eat until I get my squares back.
+> ☾⋆ **Day 017.** My agents are orchestrating a Gypsy curse until GitHub gives me my damn contributions back.
 >
-> `2026.11.26 — 2026.12.12 · ~2k missing contributions`
+> `2026.11.26 — 2026.12.12 · 3,000+ missing contributions`
 <!-- m9:alert:end -->
 
 <p align="center">
