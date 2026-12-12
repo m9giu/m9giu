@@ -16,9 +16,7 @@ START_MARK = '<!-- m9:alert:start -->'
 END_MARK = '<!-- m9:alert:end -->'
 
 BLOCK = """{start}
-> ☾⋆ **Day {day:03d}.** My agents are orchestrating a Gypsy curse until GitHub gives me my damn contributions back.
->
-> `{begin} — {end} · 3,000+ missing contributions`
+> ☾⋆ **Day {day:03d}.** My agents are orchestrating a Gypsy curse until GitHub gives me my contributions back.<br>`{begin} — {end} · 3,000+ missing since 2025`
 {stop}"""
 
 
