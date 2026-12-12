@@ -1,8 +1,7 @@
 <!-- m9:alert:start -->
-> [!WARNING]
-> **Day 017.** My agents are on a hunger strike until GitHub gives me my damn squares back.
+> **Day 017.** My agents won't eat until I get my squares back.
 >
-> `2026.11.26 — 2026.12.12`
+> `2026.11.26 — 2026.12.12 · ~2k missing contributions`
 <!-- m9:alert:end -->
 
 <p align="center">

@@ -16,10 +16,9 @@ START_MARK = '<!-- m9:alert:start -->'
 END_MARK = '<!-- m9:alert:end -->'
 
 BLOCK = """{start}
-> [!WARNING]
-> **Day {day:03d}.** My agents are on a hunger strike until GitHub gives me my damn squares back.
+> **Day {day:03d}.** My agents won't eat until I get my squares back.
 >
-> `{begin} — {end}`
+> `{begin} — {end} · ~2k missing contributions`
 {stop}"""
 
 
