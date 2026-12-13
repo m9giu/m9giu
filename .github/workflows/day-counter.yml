@@ -1,9 +1,13 @@
 name: Day counter
 
-# 23:17 UTC = 00:17 Europe/Madrid (CET). Under CEST it lands at 01:17 local.
+# 23:17 UTC = 00:17 Europe/Madrid (CET). The second window is a safety net:
+# GitHub's scheduler can delay or drop a cron run, and this makes the day
+# boundary land before the Madrid morning. The script is idempotent, so the
+# second run never produces a second commit.
 on:
   schedule:
     - cron: '17 23 * * *'
+    - cron: '17 6 * * *'
   workflow_dispatch:
 
 permissions:
@@ -34,4 +38,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add README.md
           git commit -m "chore: the curse continues"
-          git push
+          git push origin HEAD:main
